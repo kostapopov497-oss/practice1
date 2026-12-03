@@ -1,0 +1,12 @@
+[1mdiff --git a/main.py b/main.py[m
+[1mindex 1fb8295..58ba88d 100644[m
+[1m--- a/main.py[m
+[1m+++ b/main.py[m
+[36m@@ -1,3 +1,4 @@[m
+ def greet(name):[m
+[31m-	print(f"Hello, {name}!")[m
+[31m-greet("Student")[m
+[32m+[m[32m    print(f"Welcome, {name}!")[m
+[32m+[m
+[32m+[m[32mgreet("Student")[m
+\ No newline at end of file[m
